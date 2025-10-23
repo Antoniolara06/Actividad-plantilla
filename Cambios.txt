@@ -1,0 +1,11 @@
+Antonio Lara Martínez
+
+Los cambios que he realizado son:
+-Cambiar la imagen de fondo
+-Titulo de la página en el navegador
+-Titulo de la página 
+-Texto de la página
+-Color del titulo
+-Color del subtitulo
+-Cambiadas imágenes 
+-Cambiado texto de pestañas
